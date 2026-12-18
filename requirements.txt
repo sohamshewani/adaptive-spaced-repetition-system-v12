@@ -1,0 +1,4 @@
+# requirements.txt
+# List of dependencies required for the project
+# Note: This file should be updated with actual package versions
+flask

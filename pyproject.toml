@@ -1,0 +1,4 @@
+[tool.poetry]
+name = "adaptive-spaced-repetition-system"
+version = "0.1.0"
+authors = [

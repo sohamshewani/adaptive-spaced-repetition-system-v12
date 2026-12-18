@@ -1,0 +1,23 @@
+import unittest
+
+from main import AdaptiveSpacedRepetitionSystem
+
+class TestAdaptiveSpacedRepetitionSystem(unittest.TestCase):
+
+    def setUp(self):
+        self.system = AdaptiveSpacedRepetitionSystem()
+
+    def test_initialization(self):
+        self.assertIsNotNone(self.system)
+
+    def test_add_card(self):
+        self.system.add_card('Card 1', 'Definition 1')
+        self.assertIn('Card 1', self.system.cards)
+
+    def test_review_card(self):
+        self.system.add_card('Card 2', 'Definition 2')
+        self.system.review_card('Card 2')
+        self.assertEqual(self.system.cards['Card 2'].review_count, 1)
+
+if __name__ == '__main__':
+    unittest.main()
